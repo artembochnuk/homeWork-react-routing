@@ -65,10 +65,10 @@ function Courses() {
       </div>
       <div className="cards-grid">
         {courses.map((course) => (
-          <article className="course-card">
-          <div className={`course-card__icon ${course.toneicon}`} aria-hidden="true">{course.icon}</div>
-          <h2>{course.title}</h2>
-          <p>{course.descr}</p>
+          <article className="course-card" key={course.id}>
+            <div className={`course-card__icon ${course.toneicon}`} aria-hidden="true">{course.icon}</div>
+              <h2>{course.title}</h2>
+              <p>{course.descr}</p>
           <div className="course-card__meta">
             <div><span>Тривалість</span><strong>{course.duration} місяців</strong></div>
             <div><span>Вартість</span><strong>{course.price} ₴</strong></div>

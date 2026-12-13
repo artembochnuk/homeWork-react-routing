@@ -32,7 +32,7 @@ function Teachers() {
       </div>
       <div className="cards-grid">
         {teachers.map((teacher) => (
-          <article className="teacher-card">
+          <article className="teacher-card" key={teacher.id}>
           <img className="teacher-card__photo" src={teacher.src} alt={`Ілюстративний портрет: ${teacher.name}`} />
           <div className="teacher-card__body">
             <h2>{teacher.name}</h2>
